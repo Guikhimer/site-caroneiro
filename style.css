@@ -1,0 +1,353 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+.interface,
+.interface-header,
+.interface-footer {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER E MENU */
+.top-header {
+    background-color: rgb(240, 248, 255);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.interface-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logotipo img {
+    height: 80px;
+}
+
+.menu-navegacao ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu-navegacao a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu-navegacao a:hover {
+    color: #0077ff;
+}
+
+/* BANNER PRINCIPAL */
+.banner {
+    background: black url('imagens/banner.jpg') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 50, 100, 0.5);
+}
+
+.conteudo-banner {
+    position: relative;
+    color: #fff;
+    z-index: 2;
+}
+
+.conteudo-banner h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.conteudo-banner p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.barra-de-pesquisa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    border-radius: 30px;
+    padding: 5px;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.barra-de-pesquisa input {
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    border-radius: 30px;
+    flex: 1;
+}
+
+.barra-de-pesquisa button {
+    background: #0077ff;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    padding: 10px 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.barra-de-pesquisa button:hover {
+    background: #005ecc;
+}
+
+/* DESTINOS EM DESTAQUE */
+.destinos {
+    padding: 60px 0;
+    background: #fff;
+}
+
+.destinos h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 40px;
+}
+
+.cards-destinos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #f5f5f5;
+    border-radius: 15px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    padding: 15px;
+    color: #333;
+}
+
+/* COMO FUNCIONA */
+.como-funciona {
+    background: #f0f8ff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.como-funciona h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+.passos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.passo {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 280px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.passo:hover {
+    transform: translateY(-5px);
+}
+
+.passo i {
+    font-size: 2.5rem;
+    color: #0077ff;
+    margin-bottom: 15px;
+}
+
+.passo h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    color: #222;
+}
+
+.passo p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* RODAPÉ */
+footer {
+    background: rgb(0, 25, 50);
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+.interface-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.texto-footer p h3{
+    font-size: 0.7rem;
+    color: #ddd;
+}
+
+.links-footer h4,
+.redes-sociais h4 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.links-footer ul {
+    list-style: none;
+}
+
+.links-footer a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.95rem;
+    display: block;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+.links-footer a:hover {
+    color: #fff;
+}
+
+.redes-sociais a {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.redes-sociais a:hover {
+    color: #00bfff;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 10px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+/* pequenos ajustes para perfil e chat */
+.profile-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 800px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.avatar {
+    font-size: 48px;
+    width: 96px;
+    height: 96px;
+    border-radius: 12px;
+    background: #f0f4ff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* AUTH (login/cadastro) */
+.auth-page{display:grid;place-items:center;height:80vh}
+.card{width:320px;padding:16px;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(8,18,40,0.06)}
+label{display:block;margin-bottom:8px;color:#333}
+input,textarea{width:100%;padding:8px;border-radius:8px;border:1px solid #e6eef9;margin-top:6px}
+
+/* chat */
+.chat-container{display:flex;gap:12px;max-width:1100px;margin:18px auto;padding:0 16px}
+.conversations{width:260px;background:#fff;padding:10px;border-radius:10px}
+.chat-window{flex:1;background:#fff;padding:12px;border-radius:10px;display:flex;flex-direction:column}
+.messages{flex:1;overflow:auto;padding:8px;max-height:60vh}
+.composer{display:flex;gap:8px;margin-top:8px}
+.composer input{flex:1;padding:10px;border-radius:8px;border:1px solid #e6eef9}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .interface-header {
+        flex-direction: column;
+    }
+
+    .menu-navegacao ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .banner h1 {
+        font-size: 2rem;
+    }
+
+    .conteudo-banner p {
+        font-size: 1rem;
+    }
+
+    .passos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .interface-footer {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .cards-destinos {
+        grid-template-columns: 1fr;
+    }
+}

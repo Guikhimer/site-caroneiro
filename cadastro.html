@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Cadastrar — Caroneiro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-page">
+    <form id="signupForm" class="card" autocomplete="off">
+      <h2>Criar conta</h2>
+      <label>Nome
+        <input id="signupName" required />
+      </label>
+      <label>Email
+        <input id="signupEmail" type="email" required />
+      </label>
+      <label>Senha
+        <input id="signupPass" type="password" required />
+      </label>
+      <label>Biografia
+        <textarea id="signupBio" rows="3"></textarea>
+      </label>
+      <button type="submit">Criar conta</button>
+      <p>Já tem conta? <a href="login.html">Entrar</a></p>
+    </form>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

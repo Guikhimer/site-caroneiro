@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Perfil — Caroneiro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-header">
+    <div class="interface-header">
+      <div class="logotipo">
+        <a href="index.html"><img src="imagens/logo.png" alt="Logo"></a>
+      </div>
+      <nav class="menu-navegacao">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="perfil.html">Viajantes</a></li>
+          <li><a href="chat.html">Grupos</a></li>
+          <li><a href="login.html" id="loginLink">Entrar / Cadastrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="interface">
+    <section class="profile-card">
+      <div class="avatar" id="avatar">🧑</div>
+      <h2 id="profileName">Convidado</h2>
+      <p id="profileBio">Faça login para ver ou editar seu perfil.</p>
+
+      <div class="profile-actions">
+        <button id="addFriendBtn">Adicionar como amigo</button>
+        <button id="msgBtn" onclick="location.href='chat.html'">Enviar mensagem</button>
+        <button id="logoutBtn" class="danger">Sair</button>
+      </div>
+
+      <h3>Viagens</h3>
+      <ul id="tripsList"></ul>
+
+      <h3>Avaliações</h3>
+      <div id="reviews">Nenhuma avaliação ainda.</div>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="perfil.js"></script>
+</body>
+</html>
